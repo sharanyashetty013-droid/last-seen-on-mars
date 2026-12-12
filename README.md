@@ -55,7 +55,7 @@ Kids know "a rover went to Mars". Few know that Opportunity was built for **90 d
 | **Seen from orbit** | The real HiRISE and LROC orbital photo of each landing site. |
 | **Dust storm simulator** | Darken the Martian sky on the real 3D planet and watch Opportunity's power fall from 645 to 22 watt-hours. |
 | **Planned vs. actually lived** | How long each mission was planned for, against how long it really lasted. |
-| **Live Mars clocks** | The local solar time right now at every Mars landing site. |
+| **Live Mars clocks** | The local solar time right now at every Mars landing site |
 | **Live Voyager distance** | Voyager 1's distance from Earth, ticking up in real time. |
 | **Signal lab** | Send a message to the Moon, Mars or Voyager 1 with real light-travel time, using today's Earth–Mars distance from JPL orbital elements. |
 | **Mission log** | Reach all eight machines to unlock a certificate with your name. |
